@@ -1,0 +1,2 @@
+# Plan thực hiện
+1. Chuẩn hóa schema và dữ liệu mẫu (đã tạo, validate). 2. Core lập kế hoạch, tạo đề, chấm điểm, lỗi sai (test). 3. Web UI luồng dọc (QA HTML). 4. Mobile native source và SQLite (chưa chạy). 5. Worker/D1 migration, import (mock/SQLite đã test). 6. Sau khi có mạng: install, lockfile, build/test React19 + Expo SDK, fix dependency, D1 local rồi deploy theo yêu cầu. 7. Xác minh học liệu theo SGK, thêm môn, tự luận/thực hành, static manifest, báo cáo có rate limit, SEO, offline/PWA, backup. Xem features.md và verification.md. Không tự phát hành, không tạo chi phí.

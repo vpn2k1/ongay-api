@@ -1,0 +1,592 @@
+[
+  {
+    "id": "toan-6-phan-so",
+    "grade": 6,
+    "subject": "Toán",
+    "chapter": "Số và phép tính",
+    "title": "Phân số",
+    "version": 1,
+    "status": "demo",
+    "source": "Tự biên soạn minh họa; chưa đối chiếu phiên bản SGK hiện hành.",
+    "theory": "Hai phân số bằng nhau nếu tích chéo bằng nhau. Khi cộng hai phân số khác mẫu, quy đồng mẫu trước.",
+    "formula": "a/b + c/b = (a+c)/b",
+    "example": "1/3 + 1/6 = 2/6 + 1/6 = 1/2",
+    "oral": [
+      {
+        "prompt": "Em hãy trình bày kiến thức trọng tâm về phân số.",
+        "answer": "Hai phân số bằng nhau nếu tích chéo bằng nhau. Khi cộng hai phân số khác mẫu, quy đồng mẫu trước."
+      },
+      {
+        "prompt": "Nêu công thức hoặc quy tắc và một ví dụ.",
+        "answer": "a/b + c/b = (a+c)/b — 1/3 + 1/6 = 2/6 + 1/6 = 1/2"
+      }
+    ],
+    "questions": [
+      {
+        "id": "toan-6-phan-so-q1",
+        "lessonId": "toan-6-phan-so",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "1/4 + 1/4 bằng bao nhiêu?",
+        "options": [
+          "1/8",
+          "1/2",
+          "2/8",
+          "1/4"
+        ],
+        "correct": 1,
+        "explanation": "Cộng tử số và giữ nguyên mẫu."
+      },
+      {
+        "id": "toan-6-phan-so-q2",
+        "lessonId": "toan-6-phan-so",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Phân số nào bằng 2/3?",
+        "options": [
+          "4/9",
+          "3/2",
+          "4/6",
+          "2/6"
+        ],
+        "correct": 2,
+        "explanation": "Nhân cả tử và mẫu với 2."
+      },
+      {
+        "id": "toan-6-phan-so-q3",
+        "lessonId": "toan-6-phan-so",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "3/5 − 1/5 bằng?",
+        "options": [
+          "2/5",
+          "2/0",
+          "4/5",
+          "3/5"
+        ],
+        "correct": 0,
+        "explanation": "Trừ tử số, giữ mẫu."
+      }
+    ]
+  },
+  {
+    "id": "toan-7-so-huu-ti",
+    "grade": 7,
+    "subject": "Toán",
+    "chapter": "Số hữu tỉ",
+    "title": "Số hữu tỉ",
+    "version": 1,
+    "status": "demo",
+    "source": "Tự biên soạn minh họa; chưa đối chiếu phiên bản SGK hiện hành.",
+    "theory": "Số hữu tỉ viết được dưới dạng a/b với a, b nguyên và b khác 0. Số nguyên cũng là số hữu tỉ.",
+    "formula": "a/b (b ≠ 0)",
+    "example": "−0,5 = −1/2",
+    "oral": [
+      {
+        "prompt": "Em hãy trình bày kiến thức trọng tâm về số hữu tỉ.",
+        "answer": "Số hữu tỉ viết được dưới dạng a/b với a, b nguyên và b khác 0. Số nguyên cũng là số hữu tỉ."
+      },
+      {
+        "prompt": "Nêu công thức hoặc quy tắc và một ví dụ.",
+        "answer": "a/b (b ≠ 0) — −0,5 = −1/2"
+      }
+    ],
+    "questions": [
+      {
+        "id": "toan-7-so-huu-ti-q1",
+        "lessonId": "toan-7-so-huu-ti",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Số nào bằng −0,5?",
+        "options": [
+          "1/2",
+          "−1/2",
+          "−2",
+          "0"
+        ],
+        "correct": 1,
+        "explanation": "−0,5 = −5/10."
+      },
+      {
+        "id": "toan-7-so-huu-ti-q2",
+        "lessonId": "toan-7-so-huu-ti",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Số đối của 3/7 là?",
+        "options": [
+          "7/3",
+          "3/7",
+          "−3/7",
+          "0"
+        ],
+        "correct": 2,
+        "explanation": "Hai số đối có tổng bằng 0."
+      },
+      {
+        "id": "toan-7-so-huu-ti-q3",
+        "lessonId": "toan-7-so-huu-ti",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Số nào lớn hơn?",
+        "options": [
+          "−2",
+          "−3",
+          "−4",
+          "−5"
+        ],
+        "correct": 0,
+        "explanation": "Trên trục số, −2 ở bên phải các số còn lại."
+      }
+    ]
+  },
+  {
+    "id": "toan-8-hang-dang-thuc",
+    "grade": 8,
+    "subject": "Toán",
+    "chapter": "Đa thức",
+    "title": "Hằng đẳng thức đáng nhớ",
+    "version": 1,
+    "status": "demo",
+    "source": "Tự biên soạn minh họa; chưa đối chiếu phiên bản SGK hiện hành.",
+    "theory": "Bình phương một tổng bằng bình phương số thứ nhất cộng hai lần tích hai số cộng bình phương số thứ hai. Hiệu hai bình phương bằng tích tổng và hiệu.",
+    "formula": "(a+b)² = a²+2ab+b²\n(a−b)² = a²−2ab+b²\na²−b² = (a−b)(a+b)",
+    "example": "(x+2)² = x²+4x+4",
+    "oral": [
+      {
+        "prompt": "Em hãy trình bày kiến thức trọng tâm về hằng đẳng thức đáng nhớ.",
+        "answer": "Bình phương một tổng bằng bình phương số thứ nhất cộng hai lần tích hai số cộng bình phương số thứ hai. Hiệu hai bình phương bằng tích tổng và hiệu."
+      },
+      {
+        "prompt": "Nêu công thức hoặc quy tắc và một ví dụ.",
+        "answer": "(a+b)² = a²+2ab+b²\n(a−b)² = a²−2ab+b²\na²−b² = (a−b)(a+b) — (x+2)² = x²+4x+4"
+      }
+    ],
+    "questions": [
+      {
+        "id": "toan-8-hang-dang-thuc-q1",
+        "lessonId": "toan-8-hang-dang-thuc",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Khai triển (x+3)².",
+        "options": [
+          "x²+9",
+          "x²+6x+9",
+          "x²+3x+9",
+          "x²−6x+9"
+        ],
+        "correct": 1,
+        "explanation": "Dùng bình phương của một tổng."
+      },
+      {
+        "id": "toan-8-hang-dang-thuc-q2",
+        "lessonId": "toan-8-hang-dang-thuc",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "x²−16 bằng biểu thức nào?",
+        "options": [
+          "(x−4)²",
+          "(x+4)²",
+          "(x−4)(x+4)",
+          "(x−8)(x+2)"
+        ],
+        "correct": 2,
+        "explanation": "16 = 4²; áp dụng hiệu hai bình phương."
+      },
+      {
+        "id": "toan-8-hang-dang-thuc-q3",
+        "lessonId": "toan-8-hang-dang-thuc",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Khai triển (x−5)².",
+        "options": [
+          "x²−10x+25",
+          "x²−25",
+          "x²+10x+25",
+          "x²−5x+25"
+        ],
+        "correct": 0,
+        "explanation": "Dùng bình phương của một hiệu."
+      },
+      {
+        "id": "toan-8-hang-dang-thuc-q4",
+        "lessonId": "toan-8-hang-dang-thuc",
+        "version": 1,
+        "tag": "Vận dụng",
+        "prompt": "Giá trị 99² là?",
+        "options": [
+          "9901",
+          "9801",
+          "9810",
+          "9999"
+        ],
+        "correct": 1,
+        "explanation": "(100−1)² = 10000−200+1."
+      },
+      {
+        "id": "toan-8-hang-dang-thuc-q5",
+        "lessonId": "toan-8-hang-dang-thuc",
+        "version": 1,
+        "tag": "Vận dụng",
+        "prompt": "Rút gọn (x+1)²−(x−1)².",
+        "options": [
+          "2x",
+          "2",
+          "4x",
+          "0"
+        ],
+        "correct": 2,
+        "explanation": "Khai triển rồi trừ hai biểu thức."
+      }
+    ]
+  },
+  {
+    "id": "toan-8-da-thuc",
+    "grade": 8,
+    "subject": "Toán",
+    "chapter": "Đa thức",
+    "title": "Đa thức nhiều biến",
+    "version": 1,
+    "status": "demo",
+    "source": "Tự biên soạn minh họa; chưa đối chiếu phiên bản SGK hiện hành.",
+    "theory": "Đa thức là tổng các đơn thức. Các đơn thức đồng dạng có cùng phần biến; cộng hệ số để thu gọn.",
+    "formula": "3xy + 2xy = 5xy",
+    "example": "2x² + 3x² − x² = 4x²",
+    "oral": [
+      {
+        "prompt": "Em hãy trình bày kiến thức trọng tâm về đa thức nhiều biến.",
+        "answer": "Đa thức là tổng các đơn thức. Các đơn thức đồng dạng có cùng phần biến; cộng hệ số để thu gọn."
+      },
+      {
+        "prompt": "Nêu công thức hoặc quy tắc và một ví dụ.",
+        "answer": "3xy + 2xy = 5xy — 2x² + 3x² − x² = 4x²"
+      }
+    ],
+    "questions": [
+      {
+        "id": "toan-8-da-thuc-q1",
+        "lessonId": "toan-8-da-thuc",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Thu gọn 4x+3x.",
+        "options": [
+          "7x",
+          "7x²",
+          "12x",
+          "x"
+        ],
+        "correct": 0,
+        "explanation": "Cộng hệ số của hai đơn thức đồng dạng."
+      },
+      {
+        "id": "toan-8-da-thuc-q2",
+        "lessonId": "toan-8-da-thuc",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Đơn thức nào đồng dạng với 2xy?",
+        "options": [
+          "2x",
+          "3xy",
+          "xy²",
+          "x²y"
+        ],
+        "correct": 1,
+        "explanation": "Phần biến phải giống nhau."
+      },
+      {
+        "id": "toan-8-da-thuc-q3",
+        "lessonId": "toan-8-da-thuc",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Bậc của 3x²y là?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correct": 2,
+        "explanation": "Tổng số mũ 2+1=3."
+      }
+    ]
+  },
+  {
+    "id": "toan-9-can-bac-hai",
+    "grade": 9,
+    "subject": "Toán",
+    "chapter": "Căn thức",
+    "title": "Căn bậc hai",
+    "version": 1,
+    "status": "demo",
+    "source": "Tự biên soạn minh họa; chưa đối chiếu phiên bản SGK hiện hành.",
+    "theory": "Căn bậc hai số học của số không âm a là số không âm có bình phương bằng a.",
+    "formula": "√(a²) = |a|",
+    "example": "√49 = 7",
+    "oral": [
+      {
+        "prompt": "Em hãy trình bày kiến thức trọng tâm về căn bậc hai.",
+        "answer": "Căn bậc hai số học của số không âm a là số không âm có bình phương bằng a."
+      },
+      {
+        "prompt": "Nêu công thức hoặc quy tắc và một ví dụ.",
+        "answer": "√(a²) = |a| — √49 = 7"
+      }
+    ],
+    "questions": [
+      {
+        "id": "toan-9-can-bac-hai-q1",
+        "lessonId": "toan-9-can-bac-hai",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "√81 bằng?",
+        "options": [
+          "−9",
+          "9",
+          "±9",
+          "8"
+        ],
+        "correct": 1,
+        "explanation": "Căn số học không âm."
+      },
+      {
+        "id": "toan-9-can-bac-hai-q2",
+        "lessonId": "toan-9-can-bac-hai",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "√((-4)²) bằng?",
+        "options": [
+          "−4",
+          "0",
+          "4",
+          "16"
+        ],
+        "correct": 2,
+        "explanation": "√(a²)=|a|."
+      },
+      {
+        "id": "toan-9-can-bac-hai-q3",
+        "lessonId": "toan-9-can-bac-hai",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "√(25/4) bằng?",
+        "options": [
+          "5/2",
+          "25/2",
+          "5/4",
+          "2/5"
+        ],
+        "correct": 0,
+        "explanation": "Căn của tử chia căn của mẫu."
+      }
+    ]
+  },
+  {
+    "id": "toan-10-ham-bac-hai",
+    "grade": 10,
+    "subject": "Toán",
+    "chapter": "Hàm số và đồ thị",
+    "title": "Hàm số bậc hai",
+    "version": 1,
+    "status": "demo",
+    "source": "Tự biên soạn minh họa; chưa đối chiếu phiên bản SGK hiện hành.",
+    "theory": "Hàm số bậc hai có dạng y=ax²+bx+c với a khác 0. Đồ thị là parabol; a dương thì mở lên.",
+    "formula": "x_đỉnh = −b/(2a)",
+    "example": "y=x²−4x+3 có hoành độ đỉnh 2.",
+    "oral": [
+      {
+        "prompt": "Em hãy trình bày kiến thức trọng tâm về hàm số bậc hai.",
+        "answer": "Hàm số bậc hai có dạng y=ax²+bx+c với a khác 0. Đồ thị là parabol; a dương thì mở lên."
+      },
+      {
+        "prompt": "Nêu công thức hoặc quy tắc và một ví dụ.",
+        "answer": "x_đỉnh = −b/(2a) — y=x²−4x+3 có hoành độ đỉnh 2."
+      }
+    ],
+    "questions": [
+      {
+        "id": "toan-10-ham-bac-hai-q1",
+        "lessonId": "toan-10-ham-bac-hai",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Trục đối xứng của y=x²−6x+1 là?",
+        "options": [
+          "x=−3",
+          "x=3",
+          "x=6",
+          "y=3"
+        ],
+        "correct": 1,
+        "explanation": "−b/(2a)=3."
+      },
+      {
+        "id": "toan-10-ham-bac-hai-q2",
+        "lessonId": "toan-10-ham-bac-hai",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Parabol mở lên khi?",
+        "options": [
+          "a<0",
+          "a=0",
+          "a>0",
+          "b>0"
+        ],
+        "correct": 2,
+        "explanation": "Dấu của a quyết định hướng mở."
+      },
+      {
+        "id": "toan-10-ham-bac-hai-q3",
+        "lessonId": "toan-10-ham-bac-hai",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Đỉnh y=x²+2x+1 là?",
+        "options": [
+          "(−1;0)",
+          "(1;0)",
+          "(0;1)",
+          "(0;0)"
+        ],
+        "correct": 0,
+        "explanation": "y=(x+1)²."
+      }
+    ]
+  },
+  {
+    "id": "toan-11-dao-ham",
+    "grade": 11,
+    "subject": "Toán",
+    "chapter": "Đạo hàm",
+    "title": "Đạo hàm",
+    "version": 1,
+    "status": "demo",
+    "source": "Tự biên soạn minh họa; chưa đối chiếu phiên bản SGK hiện hành.",
+    "theory": "Đạo hàm mô tả tốc độ biến thiên tức thời. Đạo hàm của tổng bằng tổng các đạo hàm.",
+    "formula": "(xⁿ)′ = nxⁿ⁻¹ (n nguyên dương)",
+    "example": "(3x²+2x)′ = 6x+2",
+    "oral": [
+      {
+        "prompt": "Em hãy trình bày kiến thức trọng tâm về đạo hàm.",
+        "answer": "Đạo hàm mô tả tốc độ biến thiên tức thời. Đạo hàm của tổng bằng tổng các đạo hàm."
+      },
+      {
+        "prompt": "Nêu công thức hoặc quy tắc và một ví dụ.",
+        "answer": "(xⁿ)′ = nxⁿ⁻¹ (n nguyên dương) — (3x²+2x)′ = 6x+2"
+      }
+    ],
+    "questions": [
+      {
+        "id": "toan-11-dao-ham-q1",
+        "lessonId": "toan-11-dao-ham",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Đạo hàm của x³ là?",
+        "options": [
+          "x²",
+          "3x²",
+          "3x",
+          "x⁴/4"
+        ],
+        "correct": 1,
+        "explanation": "Áp dụng quy tắc lũy thừa."
+      },
+      {
+        "id": "toan-11-dao-ham-q2",
+        "lessonId": "toan-11-dao-ham",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Đạo hàm của hằng số 5 là?",
+        "options": [
+          "5",
+          "1",
+          "0",
+          "x"
+        ],
+        "correct": 2,
+        "explanation": "Hằng số không biến thiên."
+      },
+      {
+        "id": "toan-11-dao-ham-q3",
+        "lessonId": "toan-11-dao-ham",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Đạo hàm của 2x²+3x là?",
+        "options": [
+          "4x+3",
+          "2x+3",
+          "4x²",
+          "2x"
+        ],
+        "correct": 0,
+        "explanation": "Lấy đạo hàm từng hạng tử."
+      }
+    ]
+  },
+  {
+    "id": "toan-12-nguyen-ham",
+    "grade": 12,
+    "subject": "Toán",
+    "chapter": "Nguyên hàm và tích phân",
+    "title": "Nguyên hàm",
+    "version": 1,
+    "status": "demo",
+    "source": "Tự biên soạn minh họa; chưa đối chiếu phiên bản SGK hiện hành.",
+    "theory": "F là nguyên hàm của f trên một khoảng nếu F′=f trên khoảng đó. Các nguyên hàm khác nhau một hằng số.",
+    "formula": "∫xⁿ dx = xⁿ⁺¹/(n+1)+C (n nguyên không âm)",
+    "example": "∫2x dx = x²+C",
+    "oral": [
+      {
+        "prompt": "Em hãy trình bày kiến thức trọng tâm về nguyên hàm.",
+        "answer": "F là nguyên hàm của f trên một khoảng nếu F′=f trên khoảng đó. Các nguyên hàm khác nhau một hằng số."
+      },
+      {
+        "prompt": "Nêu công thức hoặc quy tắc và một ví dụ.",
+        "answer": "∫xⁿ dx = xⁿ⁺¹/(n+1)+C (n nguyên không âm) — ∫2x dx = x²+C"
+      }
+    ],
+    "questions": [
+      {
+        "id": "toan-12-nguyen-ham-q1",
+        "lessonId": "toan-12-nguyen-ham",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Nguyên hàm của 3x² là?",
+        "options": [
+          "3x³+C",
+          "x³+C",
+          "6x+C",
+          "x²+C"
+        ],
+        "correct": 1,
+        "explanation": "Đạo hàm x³ bằng 3x²."
+      },
+      {
+        "id": "toan-12-nguyen-ham-q2",
+        "lessonId": "toan-12-nguyen-ham",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Nguyên hàm của 1 là?",
+        "options": [
+          "1+C",
+          "0",
+          "x+C",
+          "x²+C"
+        ],
+        "correct": 2,
+        "explanation": "Đạo hàm x bằng 1."
+      },
+      {
+        "id": "toan-12-nguyen-ham-q3",
+        "lessonId": "toan-12-nguyen-ham",
+        "version": 1,
+        "tag": "Cơ bản",
+        "prompt": "Nguyên hàm của 4x là?",
+        "options": [
+          "2x²+C",
+          "4x²+C",
+          "4+C",
+          "x²+C"
+        ],
+        "correct": 0,
+        "explanation": "Đạo hàm 2x² bằng 4x."
+      }
+    ]
+  }
+]

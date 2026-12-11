@@ -1,0 +1,1 @@
+import fs from 'node:fs';import {validateContent} from '../packages/core/index.js';const l=JSON.parse(fs.readFileSync(new URL('../content/lessons.json',import.meta.url)));validateContent(l);console.log(`${l.length} bài, ${l.flatMap(x=>x.questions).length} câu trắc nghiệm, ${l.flatMap(x=>x.oral).length} câu miệng`);

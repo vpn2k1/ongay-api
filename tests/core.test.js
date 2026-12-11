@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {plan,quiz,grade,normalize,recordResult,validateContent,modes,grades} from '../packages/core/index.js';const lessons=JSON.parse(fs.readFileSync(new URL('../content/lessons.json',import.meta.url)));const ids=['toan-8-hang-dang-thuc','toan-8-da-thuc'];
+test('all grades and valid content',()=>{assert.ok(validateContent(lessons));assert.deepEqual([...new Set(lessons.map(l=>l.grade))],grades)});
+test('invalid content rejected',()=>{const l=structuredClone(lessons);l[0].questions[0].correct=9;assert.throws(()=>validateContent(l));});
+test('plan totals and boundaries',()=>{for(const m of modes)for(const n of [10,15,30,60,120,240])assert.equal(plan(m,n).reduce((a,b)=>a+b),n);assert.throws(()=>plan('Miệng',0));assert.throws(()=>plan('bad',30));});
+test('seeded scoped no duplicates',()=>{const a=quiz(lessons,ids,5,12);assert.deepEqual(a,quiz(lessons,ids,5,12));assert.equal(new Set(a.questions.map(q=>q.id)).size,5);assert.ok(a.questions.every(q=>ids.includes(q.lessonId)));assert.throws(()=>quiz(lessons,['not-found']));});
+test('shortfall',()=>{const r=quiz(lessons,[ids[0]],10);assert.equal(r.shortfall,5);assert.equal(r.questions.length,5)});
+test('grading missing and wrong; mistakes cleared on correction',()=>{const {questions:q}=quiz(lessons,ids,3,12);const a={[q[0].id]:q[0].correct,[q[1].id]:(q[1].correct+1)%4};assert.equal(grade(q,a).correct,1);const s=recordResult({},q,a);assert.equal(s.mistakes.length,2);const fixed=recordResult(s,q,Object.fromEntries(q.map(x=>[x.id,x.correct])));assert.equal(fixed.mistakes.length,0);assert.equal(fixed.history.length,2)});
+test('Vietnamese search',()=>assert.equal(normalize('Hằng đẳng thức'),'hang dang thuc'));

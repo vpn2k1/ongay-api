@@ -1,0 +1,2 @@
+# SEO plan
+Demo có title, description, favicon và noindex. Chưa SEO production: hiện React SPA, không có HTML từng bài SSG, canonical/sitemap/OG image/domain thực. Sau khi có học liệu reviewed: sinh HTML React prerender cho /lop-{n}/{mon}/{bai}; title, description, H1 và liên kết duy nhất theo bài; sitemap chỉ URL published, robots theo môi trường, canonical domain thật, 404 và kiểm tra HTML crawlable. Không index bài mẫu/chưa duyệt. Chưa đo Lighthouse hoặc Core Web Vitals.
